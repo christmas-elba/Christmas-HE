@@ -41,3 +41,16 @@ show = function(i) {
 <script>
 document.getElementById('mailto').textContent = 'Abrir Outlook';
 </script>
+
+
+<script>
+const logoOriginal = document.querySelector('.brand-logo');
+const logoOficial = document.createElement('img');
+
+logoOficial.src = './Nuevo%20Logo%20Elba%20-%20MODIFICADO-02-1.png';
+logoOficial.alt = 'Elba Hotels & Resorts';
+logoOficial.className = 'brand-logo';
+logoOficial.style.cssText = 'display:block;width:clamp(72px,12vh,110px);height:auto;object-fit:contain;margin:0 auto 10px;mix-blend-mode:normal;';
+
+logoOriginal.replaceWith(logoOficial);
+</script>
