@@ -31,3 +31,13 @@ show = function(i) {
   botonCorreo.href = 'mailto:?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(mensaje);
 };
 </script>
+
+
+<style>
+#outlook {
+  display: none !important;
+}
+</style>
+<script>
+document.getElementById('mailto').textContent = 'Abrir Outlook';
+</script>
